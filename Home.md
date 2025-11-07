@@ -15,6 +15,7 @@ Vantagem: fácil invalidar sessões.
 Desvantagem: menos escalável — exige controle centralizado de sessões.
 
 🌐 Autenticação federada
+
 O processo de autenticação é delegado a um provedor externo (ex.: Google, Microsoft, Facebook).
 O usuário faz login em um serviço confiável e usa esse mesmo login em outros sistemas.
 Padrões comuns: OAuth 2.0, OpenID Connect, SAML.
